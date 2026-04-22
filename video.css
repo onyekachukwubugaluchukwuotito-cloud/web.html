@@ -1,0 +1,18 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: light;
+  font-family: Inter, Arial, sans-serif;
+  background: lawngreen;
+  color: rgb(0, 0, 0);
+  line-height: 1.6;
+  
+}
+
+.site-footer {
+  background: rgb(253, 145, 4);
+  color:midnightblue;
+  padding: 2rem 0;
+}
